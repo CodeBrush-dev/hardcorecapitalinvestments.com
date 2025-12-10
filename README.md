@@ -1,0 +1,2 @@
+# hardcorecapitalinvestments.com
+hardcorecapitalinvestments.com
